@@ -5,7 +5,7 @@
   "description": "Free zero-dependency CLI utilities for FiveM server owners: server.cfg security auditor and SteamID64 / steam:hex / Steam2 / Steam3 converter — by Mythos (mythos.ac).",
   "main": "./check-server-cfg.mjs",
   "bin": {
-    "mythos-fivem-tools": "./cli.mjs"
+    "mythos-fivem-tools": "cli.mjs"
   },
   "scripts": {
     "test": "node --test"
