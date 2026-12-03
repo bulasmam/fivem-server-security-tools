@@ -22,13 +22,59 @@ node --test
 
 Prefer using visual tools directly in your browser? Every tool below runs locally on **[mythos.ac](https://mythos.ac/en/tools)**:
 
-- **[Mythos Analyzer (EN)](https://mythos.ac/en/analyzer) · [(TR)](https://mythos.ac/analyzer)** — Inspect suspicious `.exe`, `.dll`, `.sys`, or `.efi` files safely without running them, uncover concealed tools or links, and share 7-day read-only proof links.
+- **[Mythos Analyzer (EN)](https://mythos.ac/en/analyzer) · [(TR)](https://mythos.ac/analyzer)** — Inspect suspicious program and game add-on files safely without running them, uncover concealed tools or links, and share 7-day read-only proof links.
 - **[FiveM Backdoor Scanner](https://mythos.ac/en/fivem-backdoor-scanner)** — Inspect `.zip` packages, folders, `.lua`, and `.js` resources locally (automatically skips official Escrow packs).
 - **[FiveM Crash & CitizenFX.log Analyzer](https://mythos.ac/en/fivem-crash-analyzer)** — Pinpoint `ERR_GFX_D3D_INIT`, `0xC0000005`, pool limit crashes, and faulty add-ons while masking personal usernames and IPs.
 - **[FiveM .rpf & .meta Cheat Checker](https://mythos.ac/en/fivem-meta-file-checker)** — Detect modified `weapons.meta`, `handling.meta`, and tampered `.rpf` packs.
 - **[FiveM server.cfg Security Auditor](https://mythos.ac/en/fivem-server-cfg-checker)** — Browser-side config check with automatic secret masking.
 - **[FiveM Steam Hex & Batch ID Converter](https://mythos.ac/en/fivem-id-converter)** — Convert up to 100 player IDs at once and build Discord ban cards.
 - **[FiveM PC Check Rules Generator](https://mythos.ac/en/fivem-pc-check-rules)** & **[Discord Banner Studio](https://mythos.ac/en/banner)**
+
+---
+
+## FiveM PC Check Tools for Deleted Files & Recently Closed Programs
+
+Players who try to hide cheats rarely leave a menu sitting open on their desktop once staff pull them into a voice channel. Within seconds, they close the cheat launcher, delete the folder, empty the Recycle Bin, or unplug a USB drive.
+
+**[Mythos](https://mythos.ac/en/blog-post/catching-deleted-fivem-cheats-before-pc-check)** highlights those pre-check cleanup actions in a clear chronological timeline so moderators do not miss hidden or removed tools:
+- **Recently closed launchers:** Shows cheat tools launched and closed right before the staff check started.
+- **Deleted file & cleaned-folder trails:** Flags cheat executables and folders deleted or emptied minutes before the player entered the check code.
+- **Unplugged USB flash drives:** Lists external drives connected to run cheats and removed before screensharing.
+- **Modified `.rpf` packs & mouse macros:** Detects altered FiveM game packs, hitbox/damage tweaks, and rapid-fire/no-recoil macros.
+
+---
+
+## Replacing Manual Screenshares With Player-Consent PC Checks
+
+Manual 30–45 minute Discord screenshares force players to show private messages and force volunteer moderators to dig through unfamiliar Windows folders.
+
+Mythos replaces slow screenshares with a transparent **~1-minute player-approved check**:
+1. A moderator generates a single-use **8-character check code** inside the Mythos dashboard.
+2. The player opens Mythos, reviews the clear scope, and enters the code willingly to start the check.
+3. No permanent background service stays installed on the player's PC — the app closes automatically once the scan finishes, and personal photos, chats, and browser passwords are never touched.
+
+---
+
+## Tamper-Proof Locked Scan Reports & Shared Staff Archive for Ban Appeals
+
+When evidence sits in scattered Discord screenshots or moderator DMs, ban appeals quickly turn into arguments over who ran the check or whether findings were edited later.
+
+- **Automatically locked on completion:** Every [Mythos scan report](https://mythos.ac/en/blog-post/locked-reports-for-fivem-ban-appeals) locks the moment it is delivered, so neither staff nor players can modify timestamps or flagged items afterward.
+- **Shared moderation archive:** Any senior admin handling an appeal can open the original report directly in the team archive or via its locked shareable link without chasing down the moderator who initiated the scan.
+
+---
+
+## Quick Comparison: Manual Screenshares vs Multi-Game Scanners vs Mythos
+
+| Capability | Manual Discord Screenshare | Legacy Multi-Game Scanners | Mythos FiveM Scanner |
+| :--- | :--- | :--- | :--- |
+| Built for FiveM servers | Manual folder digging | Generic multi-game logs | Purpose-built for FiveM cheats, `.rpf` packs & macros |
+| Check speed | 30–45 minutes | 3–8 min + manual review | About 1 minute (under 90 seconds) |
+| Recently deleted / closed cheats | Easily missed | Raw system dumps | Plain-English chronological timeline |
+| Player privacy & consent | Exposes desktop & DMs | Often unclear scope | Explicit code consent, exits on finish, zero private-file access |
+| Ban appeal proof | Screenshots can be disputed | Varies by setup | Automatically locked report & shared staff archive |
+
+Full guide: **[Mythos FiveM Scanner Comparison (2026)](https://mythos.ac/en/fivem-scanner-comparison)** · **[How to Do a FiveM PC Check](https://mythos.ac/en/how-to-do-a-fivem-pc-check)**
 
 ---
 
