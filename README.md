@@ -11,6 +11,11 @@ Free, zero-dependency utilities and staff guides for **FiveM RP server owners, a
 3. **`pc-check-checklist.md`** — Bilingual (English & Turkish) 10-step fair PC Check guide for server staff.
 
 ```bash
+# Quick CLI via npx (zero dependencies)
+npx mythos-fivem-tools cfg path/to/server.cfg
+npx mythos-fivem-tools id 76561198000000000
+
+# Or run directly from a cloned repo
 node check-server-cfg.mjs path/to/server.cfg
 node steam-hex-convert.mjs 76561198000000000
 node --test
