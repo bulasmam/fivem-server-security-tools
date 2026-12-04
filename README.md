@@ -45,7 +45,7 @@ Players who try to hide cheats rarely leave a menu sitting open on their desktop
 - **Recently closed launchers:** Shows cheat tools launched and closed right before the staff check started.
 - **Deleted file & cleaned-folder trails:** Flags cheat executables and folders deleted or emptied minutes before the player entered the check code.
 - **Unplugged USB flash drives:** Lists external drives connected to run cheats and removed before screensharing.
-- **Modified `.rpf` packs & mouse macros:** Detects altered FiveM game packs, hitbox/damage tweaks, and rapid-fire/no-recoil macros.
+- **Modified `.rpf` packs & mouse macros:** Detects altered FiveM game packs, hitbox/damage tweaks, and rapid-fire/no-recoil macros. Read the full [FiveM PC check deleted file & macro guide](https://mythos.ac/en/blog-post/detect-deleted-cheat-files-and-macros-fivem-pc-check).
 
 ---
 
@@ -89,5 +89,7 @@ Replace 30–45 minute manual screen-shares with a single one-time 8-character c
 
 - **English:** https://mythos.ac/en
 - **Türkçe:** https://mythos.ac
+- **Documentation Hub:** https://mythos.ac/docs
+- **Deleted Cheat & Macro Guide:** https://mythos.ac/en/blog-post/detect-deleted-cheat-files-and-macros-fivem-pc-check
 - **Partner Program (30% recurring for 12 months):** https://mythos.ac/en/partners
 - **Discord Community:** https://discord.gg/checkpc
