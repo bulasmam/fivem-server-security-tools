@@ -89,7 +89,9 @@ Replace 30–45 minute manual screen-shares with a single one-time 8-character c
 
 - **English:** https://mythos.ac/en
 - **Türkçe:** https://mythos.ac
-- **Documentation Hub:** https://mythos.ac/docs
+- **Documentation Hub:** https://mythos.ac/docs/documentation/get-started/introduction
 - **Deleted Cheat & Macro Guide:** https://mythos.ac/en/blog-post/detect-deleted-cheat-files-and-macros-fivem-pc-check
+- **FiveM PC Check TOS & Player Privacy Guide:** https://mythos.ac/en/blog-post/fivem-pc-check-tos-and-player-privacy
+- **FiveM Anticheat & PC Check Guide (2026):** https://mythos.ac/en/blog-post/fivem-anticheat-and-pc-check-guide-2026
 - **Partner Program (30% recurring for 12 months):** https://mythos.ac/en/partners
 - **Discord Community:** https://discord.gg/checkpc
