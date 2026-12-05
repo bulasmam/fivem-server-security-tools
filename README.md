@@ -83,6 +83,18 @@ Full guide: **[Mythos FiveM Scanner Comparison (2026)](https://mythos.ac/en/five
 
 ---
 
+
+---
+
+## RedM Player Checks & Anti-Cheat Support (New)
+
+Mythos now supports **RedM** roleplay and PvP servers alongside FiveM with the same 1-minute, player-approved check flow:
+- Detects hidden RedM menus, recently closed cheat tools, and removed cheat files.
+- Flags altered RedM visual/rendering settings (such as brightness, foliage, or bush removal tweaks) and unauthorized RedM.app plugins.
+- Tracks unplugged USB drives and rapid-fire/no-recoil mouse macros.
+- Protects player privacy — personal photos, chats, browser history, and saved passwords are never touched.
+- See the [RedM PC Check Checklist](./redm-pc-check-checklist.md) and our dedicated [RedM Fair PC Check Guide](https://github.com/bulasmam/redm-pc-check-guide).
+
 ## Need 1-Minute Automated FiveM PC Checks?
 
 Replace 30–45 minute manual screen-shares with a single one-time 8-character check code and a locked evidence report delivered to your dashboard and Discord channel:
