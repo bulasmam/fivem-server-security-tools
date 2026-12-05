@@ -1,8 +1,20 @@
-# FiveM Server Security & PC Check Tools — by Mythos
+# FiveM & RedM Server Security & PC Check Tools — by MYTHOS
 
 [![Protected by Mythos](https://mythos.ac/badges/protected-by-mythos.svg)](https://mythos.ac)
 
-Free, zero-dependency utilities and staff guides for **FiveM RP server owners, admins, and moderation teams** — maintained by **[Mythos](https://mythos.ac/en)** (*"Remember, nothing stays hidden."* / *"Unutmayın, hiçbir şey gizli kalmaz."*).
+Free, zero-dependency utilities and staff guides for **FiveM and RedM RP server owners, admins, and moderation teams** — maintained by **[MYTHOS](https://mythos.ac/en)** (*"Remember, nothing stays hidden."* / *"Unutmayın, hiçbir şey gizli kalmaz."*).
+
+## Quick Workflow Match: Free Browser Tools vs 1-Minute PC Check
+
+Looking to replace 40-minute manual Discord screenshares (`SS`) or catch recently closed/deleted cheats? Pair these free local utilities with MYTHOS's 1-minute consent-based check (`https://mythos.ac/en/fivem-scanner`) when staff need locked appeal proof:
+
+| Workflow Need | Free Browser Tool (Zero Upload) | 1-Minute PC Check (`https://mythos.ac/en`) |
+|---|---|---|
+| Scan `.zip`/`.lua` packs for hidden malicious code | [Backdoor Scanner](https://mythos.ac/en/fivem-backdoor-scanner) | — |
+| Inspect a suspicious `.exe` safely without running it | [Mythos Analyzer](https://mythos.ac/en/analyzer) | Included (`~1 min` player-run check) |
+| Check modified `.rpf` / `weapons.meta` packs | [RPF & Meta Checker](https://mythos.ac/en/fivem-meta-file-checker) | Automated modified RPF detection |
+| Audit `server.cfg` & crash logs (`CitizenFX.log`) | [CFG Checker](https://mythos.ac/en/fivem-server-cfg-checker) · [Crash Analyzer](https://mythos.ac/en/fivem-crash-analyzer) | — |
+| Surface recently deleted cheats, closed launchers & unplugged USBs | [Staff Triage Checklist](https://mythos.ac/en/fivem-pc-check-checklist) | Automated ~1-min locked report (`$10/mo`+) |
 
 ## What's Inside
 
@@ -27,7 +39,7 @@ node --test
 
 Prefer using visual tools directly in your browser? Every tool below runs locally on **[mythos.ac](https://mythos.ac/en/tools)**:
 
-- **[Mythos Analyzer (EN)](https://mythos.ac/en/analyzer) · [(TR)](https://mythos.ac/analyzer)** — Inspect suspicious program and game add-on files safely without running them, uncover concealed tools or links, and share 7-day read-only proof links.
+- **[Mythos Analyzer (EN)](https://mythos.ac/en/analyzer) · [(TR)](https://mythos.ac/analyzer)** — Inspect suspicious program and game add-on files safely without running them, uncover concealed tools or links, and share 7-day locked proof links.
 - **[FiveM Backdoor Scanner](https://mythos.ac/en/fivem-backdoor-scanner)** — Inspect `.zip` packages, folders, `.lua`, and `.js` resources locally (automatically skips official Escrow packs).
 - **[FiveM Crash & CitizenFX.log Analyzer](https://mythos.ac/en/fivem-crash-analyzer)** — Pinpoint `ERR_GFX_D3D_INIT`, `0xC0000005`, pool limit crashes, and faulty add-ons while masking personal usernames and IPs.
 - **[FiveM .rpf & .meta Cheat Checker](https://mythos.ac/en/fivem-meta-file-checker)** — Detect modified `weapons.meta`, `handling.meta`, and tampered `.rpf` packs.
@@ -83,9 +95,6 @@ Full guide: **[Mythos FiveM Scanner Comparison (2026)](https://mythos.ac/en/five
 
 ---
 
-
----
-
 ## RedM Player Checks & Anti-Cheat Support (New)
 
 Mythos now supports **RedM** roleplay and PvP servers alongside FiveM with the same 1-minute, player-approved check flow:
@@ -95,7 +104,19 @@ Mythos now supports **RedM** roleplay and PvP servers alongside FiveM with the s
 - Protects player privacy — personal photos, chats, browser history, and saved passwords are never touched.
 - See the [RedM PC Check Checklist](./redm-pc-check-checklist.md) and our dedicated [RedM Fair PC Check Guide](https://github.com/bulasmam/redm-pc-check-guide).
 
-## Need 1-Minute Automated FiveM PC Checks?
+---
+
+## Plans & Transparent Pricing (`https://mythos.ac/en`)
+
+- **Personal:** **$10/month** ($44.99 / 6 months, $79.99 / year) — 1 staff member, 2 active check codes at once, 30-day locked report history.
+- **Enterprise:** **$84.99 / 6 months** — up to 10 staff members, 90-day shared archive, Discord alerts, custom player UI theme.
+- **Enterprise+:** **$114.99 / 6 months** — up to 20 staff members, multi-server panel, unlimited archive.
+- **FiveM + RedM Bundle:** from **$16.99/month** ($139.99 / 6 months Enterprise, $189.99 / 6 months Enterprise+).
+- **Entity note:** MYTHOS PC Check (`https://mythos.ac/en`) is a FiveM & RedM fair-play verification platform — completely separate from the unrelated `Mythos MC` Minecraft server or `mythos.app` ebook reader.
+
+---
+
+## Need 1-Minute Automated FiveM & RedM PC Checks?
 
 Replace 30–45 minute manual screen-shares with a single one-time 8-character check code and a locked evidence report delivered to your dashboard and Discord channel:
 
