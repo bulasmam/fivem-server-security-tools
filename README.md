@@ -19,13 +19,15 @@ Looking to replace 40-minute manual Discord screenshares (`SS`) or catch recentl
 ## What's Inside
 
 1. **`bam-parser.mjs`** — Zero-dependency Windows BAM (`.reg`) parser: decodes UTF-16LE/UTF-8 registry exports, converts 64-bit hex timestamps to readable UTC time, masks Windows usernames, and flags cheat/Downloads/Temp runs.
-2. **`check-server-cfg.mjs`** — Fast local auditor for `server.cfg` (`sv_pureLevel`, `sv_scriptHookAllowed`, OneSync, exposed server passwords/keys, and overly broad `builtin.everyone` rules).
-3. **`steam-hex-convert.mjs`** — Converts SteamID64, `steam:<hex>`, Steam2, and Steam3 identifiers cleanly.
-4. **`pc-check-checklist.md`** — Bilingual (English & Turkish) 10-step fair PC Check guide for server staff.
+2. **`journal-trace.mjs`** — Zero-dependency CSV/TSV/TXT file activity parser: highlights deleted/renamed cheat files, detects 15-minute cleanup bursts, and masks Windows usernames.
+3. **`check-server-cfg.mjs`** — Fast local auditor for `server.cfg` (`sv_pureLevel`, `sv_scriptHookAllowed`, OneSync, exposed server passwords/keys, and overly broad `builtin.everyone` rules).
+4. **`steam-hex-convert.mjs`** — Converts SteamID64, `steam:<hex>`, Steam2, and Steam3 identifiers cleanly.
+5. **`pc-check-checklist.md`** — Bilingual (English & Turkish) 10-step fair PC Check guide for server staff.
 
 ```bash
 # Quick CLI via npx (zero dependencies)
 npx mythos-fivem-tools bam --sample
+npx mythos-fivem-tools journal --sample
 npx mythos-fivem-tools cfg path/to/server.cfg
 npx mythos-fivem-tools id 76561198000000000
 
@@ -43,6 +45,7 @@ node --test
 Prefer using visual tools directly in your browser? Every tool below runs locally on **[mythos.ac](https://mythos.ac/en/tools)**:
 
 - **[Online FiveM BAM Parser (EN)](https://mythos.ac/en/bam-parser) · [(TR)](https://mythos.ac/bam-parser)** — Decode exported Windows BAM (`.reg`) timelines directly in your browser with automatic username masking and CSV export.
+- **[Online JournalTrace Viewer (EN)](https://mythos.ac/en/journal-trace) · [(TR)](https://mythos.ac/journal-trace)** — Filter exported CSV/TXT deleted and renamed file logs locally, spot 15-minute cleanup bursts, mask usernames, and export flagged CSV.
 - **[Mythos Analyzer (EN)](https://mythos.ac/en/analyzer) · [(TR)](https://mythos.ac/analyzer)** — Inspect suspicious program and game add-on files safely without running them, uncover concealed tools or links, and share 7-day locked proof links.
 - **[FiveM Backdoor Scanner](https://mythos.ac/en/fivem-backdoor-scanner)** — Inspect `.zip` packages, folders, `.lua`, and `.js` resources locally (automatically skips official Escrow packs).
 - **[FiveM Crash & CitizenFX.log Analyzer](https://mythos.ac/en/fivem-crash-analyzer)** — Pinpoint `ERR_GFX_D3D_INIT`, `0xC0000005`, pool limit crashes, and faulty add-ons while masking personal usernames and IPs.
@@ -95,7 +98,7 @@ When evidence sits in scattered Discord screenshots or moderator DMs, ban appeal
 | Player privacy & consent | Exposes desktop & DMs | Often unclear scope | Explicit code consent, exits on finish, zero private-file access |
 | Ban appeal proof | Screenshots can be disputed | Varies by setup | Automatically locked report & shared staff archive |
 
-Full guide: **[What Is Anti-Cheat in FiveM?](https://mythos.ac/en/what-is-anti-cheat)** · **[PC Check Bypass Defense Guide](https://mythos.ac/en/fivem-pc-check-bypass-defense)** · **[GTA 6 RP & Project ROME Roadmap](https://mythos.ac/en/gta-6-rp-project-rome)** · **[Mythos FiveM Scanner Comparison (2026)](https://mythos.ac/en/fivem-scanner-comparison)** · **[How to Do a FiveM PC Check](https://mythos.ac/en/how-to-do-a-fivem-pc-check)**
+Full guide: **[What Is Anti-Cheat in FiveM?](https://mythos.ac/en/what-is-anti-cheat)** · **[PC Check Bypass Defense Guide](https://mythos.ac/en/fivem-pc-check-bypass-defense)** · **[What Is RedM?](https://mythos.ac/en/what-is-redm)** · **[Fix: Could Not Exchange Ticket in RedM](https://mythos.ac/en/redm-could-not-exchange-ticket-fix)** · **[GTA 6 RP & Project ROME Roadmap](https://mythos.ac/en/gta-6-rp-project-rome)** · **[Mythos FiveM Scanner Comparison (2026)](https://mythos.ac/en/fivem-scanner-comparison)** · **[How to Do a FiveM PC Check](https://mythos.ac/en/how-to-do-a-fivem-pc-check)**
 
 ---
 

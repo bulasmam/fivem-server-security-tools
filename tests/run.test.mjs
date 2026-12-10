@@ -5,6 +5,7 @@ import path from 'node:path'
 import test from 'node:test'
 import { auditServerCfg } from '../check-server-cfg.mjs'
 import { runCli } from '../cli.mjs'
+import { SAMPLE_JOURNAL_CSV, parseJournalTraceText } from '../journal-trace.mjs'
 import { convertSteamId } from '../steam-hex-convert.mjs'
 
 test('auditServerCfg catches insecure pure/scripthook/everyone ACE flags', () => {
@@ -39,4 +40,14 @@ test('cli.mjs handles --help, id, and cfg commands cleanly', () => {
   } finally {
     fs.unlinkSync(tmpCfg)
   }
+})
+
+test('journal-trace parses sample CSV, flags cheats, masks usernames, and handles CLI', () => {
+  const res = parseJournalTraceText(SAMPLE_JOURNAL_CSV)
+  assert.equal(res.ok, true)
+  assert.equal(res.totalRows, 7)
+  assert.ok(res.flaggedHigh >= 4)
+  assert.equal(res.cleanupBurstDetected, true)
+  assert.ok(res.entries.every((e) => e.redactedPath.includes('<USER>')))
+  assert.equal(runCli(['journal', '--sample']), 0)
 })

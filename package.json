@@ -13,6 +13,7 @@
   "files": [
     "cli.mjs",
     "bam-parser.mjs",
+    "journal-trace.mjs",
     "check-server-cfg.mjs",
     "steam-hex-convert.mjs",
     "pc-check-checklist.md",
