@@ -2,6 +2,7 @@
 import fs from 'node:fs'
 import { auditServerCfg } from './check-server-cfg.mjs'
 import { convertSteamId } from './steam-hex-convert.mjs'
+import { SAMPLE_BAM_REG, decodeRegBuffer, parseBamRegText } from './bam-parser.mjs'
 
 function printHelp() {
   console.log(`mythos-fivem-tools — Free FiveM server utilities by Mythos (https://mythos.ac/en)
@@ -9,9 +10,11 @@ function printHelp() {
 Usage:
   mythos-fivem-tools cfg <path/to/server.cfg>
   mythos-fivem-tools id <steam64 | steam:hex | STEAM_0:x:y | [U:1:id]>
+  mythos-fivem-tools bam <path/to/bam.reg | --sample>
 
 Browser utilities (no upload, no sign-up):
   https://mythos.ac/en/tools
+  https://mythos.ac/en/bam-parser
   https://mythos.ac/en/analyzer`)
 }
 
@@ -39,6 +42,17 @@ export function runCli(argv) {
       return 1
     }
     const res = convertSteamId(arg)
+    console.log(JSON.stringify(res, null, 2))
+    return 0
+  }
+  if (cmd === 'bam') {
+    if (!arg) {
+      console.error('Error: missing path to bam.reg (or pass --sample)')
+      printHelp()
+      return 1
+    }
+    const raw = arg === '--sample' ? SAMPLE_BAM_REG : decodeRegBuffer(fs.readFileSync(arg))
+    const res = parseBamRegText(raw)
     console.log(JSON.stringify(res, null, 2))
     return 0
   }

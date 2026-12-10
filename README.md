@@ -18,16 +18,19 @@ Looking to replace 40-minute manual Discord screenshares (`SS`) or catch recentl
 
 ## What's Inside
 
-1. **`check-server-cfg.mjs`** — Fast local auditor for `server.cfg` (`sv_pureLevel`, `sv_scriptHookAllowed`, OneSync, exposed server passwords/keys, and overly broad `builtin.everyone` rules).
-2. **`steam-hex-convert.mjs`** — Converts SteamID64, `steam:<hex>`, Steam2, and Steam3 identifiers cleanly.
-3. **`pc-check-checklist.md`** — Bilingual (English & Turkish) 10-step fair PC Check guide for server staff.
+1. **`bam-parser.mjs`** — Zero-dependency Windows BAM (`.reg`) parser: decodes UTF-16LE/UTF-8 registry exports, converts 64-bit hex timestamps to readable UTC time, masks Windows usernames, and flags cheat/Downloads/Temp runs.
+2. **`check-server-cfg.mjs`** — Fast local auditor for `server.cfg` (`sv_pureLevel`, `sv_scriptHookAllowed`, OneSync, exposed server passwords/keys, and overly broad `builtin.everyone` rules).
+3. **`steam-hex-convert.mjs`** — Converts SteamID64, `steam:<hex>`, Steam2, and Steam3 identifiers cleanly.
+4. **`pc-check-checklist.md`** — Bilingual (English & Turkish) 10-step fair PC Check guide for server staff.
 
 ```bash
 # Quick CLI via npx (zero dependencies)
+npx mythos-fivem-tools bam --sample
 npx mythos-fivem-tools cfg path/to/server.cfg
 npx mythos-fivem-tools id 76561198000000000
 
 # Or run directly from a cloned repo
+node bam-parser.mjs path/to/bam.reg
 node check-server-cfg.mjs path/to/server.cfg
 node steam-hex-convert.mjs 76561198000000000
 node --test
@@ -39,6 +42,7 @@ node --test
 
 Prefer using visual tools directly in your browser? Every tool below runs locally on **[mythos.ac](https://mythos.ac/en/tools)**:
 
+- **[Online FiveM BAM Parser (EN)](https://mythos.ac/en/bam-parser) · [(TR)](https://mythos.ac/bam-parser)** — Decode exported Windows BAM (`.reg`) timelines directly in your browser with automatic username masking and CSV export.
 - **[Mythos Analyzer (EN)](https://mythos.ac/en/analyzer) · [(TR)](https://mythos.ac/analyzer)** — Inspect suspicious program and game add-on files safely without running them, uncover concealed tools or links, and share 7-day locked proof links.
 - **[FiveM Backdoor Scanner](https://mythos.ac/en/fivem-backdoor-scanner)** — Inspect `.zip` packages, folders, `.lua`, and `.js` resources locally (automatically skips official Escrow packs).
 - **[FiveM Crash & CitizenFX.log Analyzer](https://mythos.ac/en/fivem-crash-analyzer)** — Pinpoint `ERR_GFX_D3D_INIT`, `0xC0000005`, pool limit crashes, and faulty add-ons while masking personal usernames and IPs.
@@ -91,7 +95,7 @@ When evidence sits in scattered Discord screenshots or moderator DMs, ban appeal
 | Player privacy & consent | Exposes desktop & DMs | Often unclear scope | Explicit code consent, exits on finish, zero private-file access |
 | Ban appeal proof | Screenshots can be disputed | Varies by setup | Automatically locked report & shared staff archive |
 
-Full guide: **[Mythos FiveM Scanner Comparison (2026)](https://mythos.ac/en/fivem-scanner-comparison)** · **[How to Do a FiveM PC Check](https://mythos.ac/en/how-to-do-a-fivem-pc-check)**
+Full guide: **[What Is Anti-Cheat in FiveM?](https://mythos.ac/en/what-is-anti-cheat)** · **[PC Check Bypass Defense Guide](https://mythos.ac/en/fivem-pc-check-bypass-defense)** · **[GTA 6 RP & Project ROME Roadmap](https://mythos.ac/en/gta-6-rp-project-rome)** · **[Mythos FiveM Scanner Comparison (2026)](https://mythos.ac/en/fivem-scanner-comparison)** · **[How to Do a FiveM PC Check](https://mythos.ac/en/how-to-do-a-fivem-pc-check)**
 
 ---
 
