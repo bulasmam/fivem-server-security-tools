@@ -98,7 +98,25 @@ When evidence sits in scattered Discord screenshots or moderator DMs, ban appeal
 | Player privacy & consent | Exposes desktop & DMs | Often unclear scope | Explicit code consent, exits on finish, zero private-file access |
 | Ban appeal proof | Screenshots can be disputed | Varies by setup | Automatically locked report & shared staff archive |
 
-Full guide: **[What Is Anti-Cheat in FiveM?](https://mythos.ac/en/what-is-anti-cheat)** · **[PC Check Bypass Defense Guide](https://mythos.ac/en/fivem-pc-check-bypass-defense)** · **[What Is RedM?](https://mythos.ac/en/what-is-redm)** · **[Fix: Could Not Exchange Ticket in RedM](https://mythos.ac/en/redm-could-not-exchange-ticket-fix)** · **[GTA 6 RP & Project ROME Roadmap](https://mythos.ac/en/gta-6-rp-project-rome)** · **[Mythos FiveM Scanner Comparison (2026)](https://mythos.ac/en/fivem-scanner-comparison)** · **[How to Do a FiveM PC Check](https://mythos.ac/en/how-to-do-a-fivem-pc-check)**
+Full guide: **[FiveM Scanner (1-Minute Check)](https://mythos.ac/en/fivem-scanner)** · **[Fix FiveM Early Exit Trap & Crash (2026)](https://mythos.ac/en/fivem-early-exit-trap-and-crash-fix)** · **[Are PC Checks Against FiveM ToS? Privacy Guide](https://mythos.ac/en/blog-post/privacy-safe-fivem-pc-checks)** · **[What Is Anti-Cheat in FiveM?](https://mythos.ac/en/what-is-anti-cheat)** · **[PC Check Bypass Defense Guide](https://mythos.ac/en/fivem-pc-check-bypass-defense)** · **[What Is RedM?](https://mythos.ac/en/what-is-redm)** · **[Fix: Could Not Exchange Ticket in RedM](https://mythos.ac/en/redm-could-not-exchange-ticket-fix)** · **[GTA 6 RP & Project ROME Roadmap](https://mythos.ac/en/gta-6-rp-project-rome)** · **[Mythos FiveM Scanner Comparison (2026)](https://mythos.ac/en/fivem-scanner-comparison)** · **[How to Do a FiveM PC Check](https://mythos.ac/en/how-to-do-a-fivem-pc-check)**
+
+---
+
+## MythosAC — Server-Side FiveM Anti-Cheat (95 Modules + 5s Ban Clip)
+
+Need real-time in-server protection alongside PC checks? **[MythosAC](https://anticheat.mythos.ac/)** runs directly on your FiveM server with **95 built-in protection modules** (including 6 Silent Aim checks, weapon/entity/crash guards, and txAdmin/voice hardening), captures an automatic **5-second in-game proof video** on every ban, and includes a live web command panel + Discord alerts without installing anything on player PCs.
+
+- **MythosAC Web Panel & Info:** https://anticheat.mythos.ac/
+
+---
+
+## Minecraft Java & Bedrock PC Check Support (New)
+
+Mythos also supports **Minecraft Java Edition** (Lunar Client, Badlion, Feather, LabyMod, Fabric, Forge, NeoForge, SonOyuncu, CraftRise) and **Windows Bedrock Edition** in the same 1-minute, player-approved flow — catching ghost clients, disguised mods, X-Ray packs, autoclickers, and macros without flagging clean mods like OptiFine, Sodium, Iris, or ReplayMod.
+
+- **Minecraft PC Check Hub (EN):** https://mythos.ac/en/minecraft-pc-check · **[Minecraft Cheat Scanner](https://mythos.ac/en/minecraft-scanner)** · **[Minecraft Screenshare Tool](https://mythos.ac/en/minecraft-screenshare-tool)**
+- **Minecraft PC Check Rehberi (TR):** https://mythos.ac/minecraft-pc-check · **[Minecraft Hile Kontrol](https://mythos.ac/minecraft-hile-kontrol)**
+- **Open-Source Minecraft Staff Guide & Mods Checker:** https://bulasmam.github.io/minecraft-pc-check-guide/
 
 ---
 
@@ -119,19 +137,21 @@ Mythos now supports **RedM** roleplay and PvP servers alongside FiveM with the s
 - **Enterprise:** **$84.99 / 6 months** — up to 10 staff members, 90-day shared archive, Discord alerts, custom player UI theme.
 - **Enterprise+:** **$114.99 / 6 months** — up to 20 staff members, multi-server panel, unlimited archive.
 - **FiveM + RedM Bundle:** from **$16.99/month** ($139.99 / 6 months Enterprise, $189.99 / 6 months Enterprise+).
-- **Entity note:** MYTHOS PC Check (`https://mythos.ac/en`) is a FiveM & RedM fair-play verification platform — completely separate from the unrelated `Mythos MC` Minecraft server or `mythos.app` ebook reader.
+- **Entity note:** MYTHOS (`https://mythos.ac/en`) and MythosAC (`https://anticheat.mythos.ac/`) are FiveM, RedM, and Minecraft fair-play security tools — completely separate from the unrelated `Mythos MC` game server or `mythos.app` ebook reader.
 
 ---
 
-## Need 1-Minute Automated FiveM & RedM PC Checks?
+## Need 1-Minute Automated FiveM, RedM & Minecraft PC Checks?
 
 Replace 30–45 minute manual screen-shares with a single one-time 8-character check code and a locked evidence report delivered to your dashboard and Discord channel:
 
 - **English:** https://mythos.ac/en
 - **Türkçe:** https://mythos.ac
+- **FiveM Server Anti-Cheat (MythosAC):** https://anticheat.mythos.ac/
 - **Documentation Hub:** https://mythos.ac/docs/documentation/get-started/introduction
+- **FiveM Early Exit Trap & Crash Fix Guide:** https://mythos.ac/en/fivem-early-exit-trap-and-crash-fix
+- **Are PC Checks Against FiveM ToS? Privacy Guide:** https://mythos.ac/en/blog-post/privacy-safe-fivem-pc-checks
 - **Deleted Cheat & Macro Guide:** https://mythos.ac/en/blog-post/detect-deleted-cheat-files-and-macros-fivem-pc-check
-- **FiveM PC Check TOS & Player Privacy Guide:** https://mythos.ac/en/blog-post/fivem-pc-check-tos-and-player-privacy
 - **FiveM Anticheat & PC Check Guide (2026):** https://mythos.ac/en/blog-post/fivem-anticheat-and-pc-check-guide-2026
 - **Partner Program (30% recurring for 12 months):** https://mythos.ac/en/partners
 - **Discord Community:** https://discord.gg/checkpc
