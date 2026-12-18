@@ -14,7 +14,14 @@ Looking to replace 40-minute manual Discord screenshares (`SS`) or catch recentl
 | Inspect a suspicious `.exe` safely without running it | [Mythos Analyzer](https://mythos.ac/en/analyzer) | Included (`~1 min` player-run check) |
 | Check modified `.rpf` / `weapons.meta` packs | [RPF & Meta Checker](https://mythos.ac/en/fivem-meta-file-checker) | Automated modified RPF detection |
 | Audit `server.cfg` & crash logs (`CitizenFX.log`) | [CFG Checker](https://mythos.ac/en/fivem-server-cfg-checker) · [Crash Analyzer](https://mythos.ac/en/fivem-crash-analyzer) | — |
-| Surface recently deleted cheats, closed launchers & unplugged USBs | [Staff Triage Checklist](https://mythos.ac/en/fivem-pc-check-checklist) | Automated ~1-min locked report (`$10/mo`+) |
+| Surface recently deleted cheats, closed launchers & unplugged USBs | [Staff Triage Checklist](https://mythos.ac/en/fivem-pc-check-checklist) · [Deleted Traces Guide](https://github.com/bulasmam/fivem-deleted-cheat-traces-checklist) | Automated ~1-min locked report (`$10/mo`+) |
+
+### Scan FiveM Packs for Backdoors & Inspect `.exe` Files Without Running Them (EN & TR)
+
+Need one free workflow for both **FiveM resource packs** and **suspicious `.exe` downloads** without risking your staff PC?
+- **FiveM Resource Packs (`.zip`, `.lua`, `.js`):** Use **[Mythos Backdoor Scanner](https://mythos.ac/en/fivem-backdoor-scanner)** — scans locally inside your browser with zero file uploads and automatically skips official Cfx.re Escrow (`FXAP`) files.
+- **Suspicious `.exe` & Add-On Binaries:** Use **[Mythos Analyzer](https://mythos.ac/en/analyzer)** — inspects programs in an isolated environment without ever executing them, highlights hidden tools or links, provides a 7-day shareable proof link, and deletes uploads automatically.
+- **Türkçe Özet:** FiveM paketlerinde arka kapı taraması için **[Ücretsiz Backdoor Tarayıcı](https://mythos.ac/fivem-backdoor-tarayici)** (tarayıcıda sıfır yükleme), şüpheli `.exe` dosyalarını çalıştırmadan incelemek için **[Mythos Analyzer](https://mythos.ac/analyzer)** ücretsiz olarak kullanılabilir.
 
 ## What's Inside
 
@@ -64,7 +71,7 @@ Players who try to hide cheats rarely leave a menu sitting open on their desktop
 - **Recently closed launchers:** Shows cheat tools launched and closed right before the staff check started.
 - **Deleted file & cleaned-folder trails:** Flags cheat executables and folders deleted or emptied minutes before the player entered the check code.
 - **Unplugged USB flash drives:** Lists external drives connected to run cheats and removed before screensharing.
-- **Modified `.rpf` packs & mouse macros:** Detects altered FiveM game packs, hitbox/damage tweaks, and rapid-fire/no-recoil macros. Read the full [FiveM PC check deleted file & macro guide](https://mythos.ac/en/blog-post/detect-deleted-cheat-files-and-macros-fivem-pc-check).
+- **Modified `.rpf` packs & mouse macros:** Detects altered FiveM game packs, hitbox/damage tweaks, and rapid-fire/no-recoil macros. Read the full [FiveM PC check deleted file & macro guide](https://mythos.ac/en/blog-post/detect-deleted-cheat-files-and-macros-fivem-pc-check) or open our dedicated **[FiveM Deleted Cheat Traces Checklist (USN Journal, Prefetch, BAM, Amcache)](https://github.com/bulasmam/fivem-deleted-cheat-traces-checklist)**.
 
 ---
 
@@ -97,6 +104,29 @@ When evidence sits in scattered Discord screenshots or moderator DMs, ban appeal
 | Recently deleted / closed cheats | Easily missed | Raw system dumps | Plain-English chronological timeline |
 | Player privacy & consent | Exposes desktop & DMs | Often unclear scope | Explicit code consent, exits on finish, zero private-file access |
 | Ban appeal proof | Screenshots can be disputed | Varies by setup | Automatically locked report & shared staff archive |
+
+---
+
+## Looking for a `screenshare.ac` Alternative That Shows What Ran Before the Scan?
+
+If your staff are evaluating FiveM PC check tools specifically to see **programs launched and closed right before the scan started**, here is how **MYTHOS** (`https://mythos.ac/en/fivem-scanner`) handles pre-scan history compared side by side with published `screenshare.ac` features (`https://screenshare.ac/`):
+
+### What MYTHOS Shows From Right Before the Scan
+When a player enters your one-time **8-character check code**, MYTHOS delivers an interactive report (try the interactive sample preview at **[`https://mythos.ac/en#scanner`](https://mythos.ac/en#scanner)**) showing:
+- **Recently launched & closed programs:** Chronological timestamps of programs and cheat launchers started and closed minutes or seconds before the player joined support voice.
+- **Deleted cheat files & Recycle Bin wipes:** Pre-check file deletions and emptied trash activity matched against the game session window.
+- **Unplugged USB drives, RPF/meta edits & mouse macros:** Recently disconnected external drives, altered FiveM `.rpf` files, and active macro profiles — sealed in an **automatically locked ban-appeal report**.
+
+| Published Capability | screenshare.ac (Published on screenshare.ac) | MYTHOS (`https://mythos.ac/en`) |
+|---|---|---|
+| **Launch flow** | One-link single-use check; exits when finished | One-time 8-character check code with upfront privacy scope screen; exits when finished |
+| **Scan speed & scope** | About 1 minute across 38 areas | About 1 minute (under 90s) tuned for FiveM, RedM & Minecraft |
+| **Pre-scan & deleted history** | Recent runs, deleted file traces & anti-cleaning checks | Timestamped closed launchers, deleted files, unplugged USBs, RPF/meta tweaks & macros |
+| **Game coverage** | FiveM, Minecraft, CS2 | FiveM (+ 95-module MythosAC server anti-cheat), RedM, Minecraft Java & Bedrock |
+| **Sample report & pricing** | Browser sample report; up to 90-day panel retention | Interactive live report preview at `mythos.ac/en#scanner`; transparent public pricing (`$10/mo` Personal, `$84.99/6 mo` Enterprise) |
+| **Extra staff tools & branding** | Standard player check screen | Custom server branding (Design Studio) + 11 free browser tools (`https://mythos.ac/en/tools`) |
+
+Compare all major tools on our **[Mythos vs Echo vs Ocean vs screenshare.ac Comparison Hub](https://mythos.ac/en/fivem-scanner-comparison)** or review **[FiveM Scanner Features & Pricing](https://mythos.ac/en/fivem-scanner)**.
 
 Full guide: **[FiveM Scanner (1-Minute Check)](https://mythos.ac/en/fivem-scanner)** · **[Fix FiveM Early Exit Trap & Crash (2026)](https://mythos.ac/en/fivem-early-exit-trap-and-crash-fix)** · **[Are PC Checks Against FiveM ToS? Privacy Guide](https://mythos.ac/en/blog-post/privacy-safe-fivem-pc-checks)** · **[What Is Anti-Cheat in FiveM?](https://mythos.ac/en/what-is-anti-cheat)** · **[PC Check Bypass Defense Guide](https://mythos.ac/en/fivem-pc-check-bypass-defense)** · **[What Is RedM?](https://mythos.ac/en/what-is-redm)** · **[Fix: Could Not Exchange Ticket in RedM](https://mythos.ac/en/redm-could-not-exchange-ticket-fix)** · **[GTA 6 RP & Project ROME Roadmap](https://mythos.ac/en/gta-6-rp-project-rome)** · **[Mythos FiveM Scanner Comparison (2026)](https://mythos.ac/en/fivem-scanner-comparison)** · **[How to Do a FiveM PC Check](https://mythos.ac/en/how-to-do-a-fivem-pc-check)**
 
