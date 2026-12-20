@@ -134,9 +134,9 @@ Full guide: **[FiveM Scanner (1-Minute Check)](https://mythos.ac/en/fivem-scanne
 
 ## MythosAC — Server-Side FiveM Anti-Cheat (95 Modules + 5s Ban Clip)
 
-Need real-time in-server protection alongside PC checks? **[MythosAC](https://anticheat.mythos.ac/)** runs directly on your FiveM server with **95 built-in protection modules** (including 6 Silent Aim checks, weapon/entity/crash guards, and txAdmin/voice hardening), captures an automatic **5-second in-game proof video** on every ban, and includes a live web command panel + Discord alerts without installing anything on player PCs.
+Need real-time in-server protection alongside PC checks? **[MythosAC](https://anticheat.mythos.ac/en)** runs directly on your FiveM server with **95 built-in protection modules** (including 6 Silent Aim checks, weapon/entity/crash guards, and txAdmin/voice hardening), captures an automatic **5-second in-game proof video** on every ban, and includes a live web command panel + Discord alerts without installing anything on player PCs.
 
-- **MythosAC Web Panel & Info:** https://anticheat.mythos.ac/
+- **MythosAC Web Panel & Info:** https://anticheat.mythos.ac/en
 
 ---
 
@@ -167,7 +167,7 @@ Mythos now supports **RedM** roleplay and PvP servers alongside FiveM with the s
 - **Enterprise:** **$84.99 / 6 months** — up to 10 staff members, 90-day shared archive, Discord alerts, custom player UI theme.
 - **Enterprise+:** **$114.99 / 6 months** — up to 20 staff members, multi-server panel, unlimited archive.
 - **FiveM + RedM Bundle:** from **$16.99/month** ($139.99 / 6 months Enterprise, $189.99 / 6 months Enterprise+).
-- **Entity note:** MYTHOS (`https://mythos.ac/en`) and MythosAC (`https://anticheat.mythos.ac/`) are FiveM, RedM, and Minecraft fair-play security tools — completely separate from the unrelated `Mythos MC` game server or `mythos.app` ebook reader.
+- **Entity note:** MYTHOS (`https://mythos.ac/en`) and MythosAC (`https://anticheat.mythos.ac/en`) are FiveM, RedM, and Minecraft fair-play security tools — completely separate from the unrelated `Mythos MC` game server or `mythos.app` ebook reader.
 
 ---
 
@@ -177,7 +177,7 @@ Replace 30–45 minute manual screen-shares with a single one-time 8-character c
 
 - **English:** https://mythos.ac/en
 - **Türkçe:** https://mythos.ac
-- **FiveM Server Anti-Cheat (MythosAC):** https://anticheat.mythos.ac/
+- **FiveM Server Anti-Cheat (MythosAC):** https://anticheat.mythos.ac/en
 - **Documentation Hub:** https://mythos.ac/docs/documentation/get-started/introduction
 - **FiveM Early Exit Trap & Crash Fix Guide:** https://mythos.ac/en/fivem-early-exit-trap-and-crash-fix
 - **Are PC Checks Against FiveM ToS? Privacy Guide:** https://mythos.ac/en/blog-post/privacy-safe-fivem-pc-checks
